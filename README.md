@@ -6,12 +6,12 @@
 
 **Offline-First Predictive Battery Intelligence & Activity Planner for Android**
 
-[![GitHub Release APK](https://img.shields.io/badge/Download_APK-stay_on_battery--twin.apk_(55.0_MB)-097954?style=for-the-badge)](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/latest)
+[![GitHub Release APK](https://img.shields.io/badge/Download_APK-stay.on.battery--twin.apk_(55.0_MB)-097954?style=for-the-badge)](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/download/v1.0.0/stay.on.battery-twin.apk)
 [![Platform](https://img.shields.io/badge/Android-API_26--36_%7C_Flutter_3.44.6-1E293B?style=for-the-badge)](app/README.md)
 [![Offline Privacy](https://img.shields.io/badge/Privacy-Zero_INTERNET_Permission-6D28D9?style=for-the-badge)](docs/specs/09-backend-privacy-security.md)
 [![Automated Tests](https://img.shields.io/badge/Tests-121%2F121_Passing-1E6F50?style=for-the-badge)](app/test)
 
-[Download Latest APK](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/latest) · [Presentation Deck (PDF)](docs/presentation/Stay_On_SNH26_Presentation.pdf) · [Architecture Specs](docs/specs/02-system-architecture.md) · [Referred Research Papers](referred-research-papers/README.md) · [App Developer Guide](app/README.md)
+[Download APK (v1.0.0)](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/download/v1.0.0/stay.on.battery-twin.apk) · [GitHub Releases](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/tag/v1.0.0) · [Presentation Deck (PDF)](docs/presentation/Stay_On_SNH26_Presentation.pdf) · [Architecture Specs](docs/specs/02-system-architecture.md) · [Referred Research Papers](referred-research-papers/README.md) · [App Developer Guide](app/README.md)
 
 </div>
 
@@ -29,7 +29,7 @@ Standard Android battery estimates extrapolate past idle consumption linearly (`
 
 | Item | Details |
 | --- | --- |
-| **APK Release Download** | [`stay on battery-twin.apk`](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/latest) (GitHub Releases — v1.0) |
+| **APK Release Download** | [Direct Download (`stay.on.battery-twin.apk`)](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/download/v1.0.0/stay.on.battery-twin.apk) · [GitHub Release (`v1.0.0`)](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/tag/v1.0.0) |
 | **Build Configuration** | Release build with R8 minification (`isMinifyEnabled = true`), resource shrinking (`isShrinkResources = true`), and `99.3%` MaterialIcons tree-shaking |
 | **Android Package & SDK** | `dev.stayon.stay_on` · `minSdk 26` (Android 8.0) · `targetSdk 35` · `compileSdk 36` |
 | **Binary Size** | `57,666,214 bytes` (`55.0 MB` / `54.99 MiB`) |
