@@ -1,0 +1,9 @@
+-keep class dev.stayon.stay_on.** { *; }
+-keep class io.flutter.app.** { *; }
+-keep class io.flutter.plugin.** { *; }
+-keep class io.flutter.util.** { *; }
+-keep class io.flutter.view.** { *; }
+-keep class io.flutter.** { *; }
+-keep class androidx.core.content.FileProvider { *; }
+-dontwarn java.lang.invoke.StringConcatFactory
+-dontwarn com.google.android.play.core.**
