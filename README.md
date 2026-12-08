@@ -11,7 +11,7 @@
 [![Offline Privacy](https://img.shields.io/badge/Privacy-Zero_INTERNET_Permission-6D28D9?style=for-the-badge)](docs/specs/09-backend-privacy-security.md)
 [![Automated Tests](https://img.shields.io/badge/Tests-121%2F121_Passing-1E6F50?style=for-the-badge)](app/test)
 
-[Download APK (v1.0.0)](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/download/v1.0.0/stay.on.battery-twin.apk) · [GitHub Releases](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/tag/v1.0.0) · [Presentation Deck (PDF)](docs/presentation/Stay_On_SNH26_Presentation.pdf) · [Architecture Specs](docs/specs/02-system-architecture.md) · [Referred Research Papers](referred-research-papers/README.md) · [App Developer Guide](app/README.md)
+[Demo Video (4m 18s)](https://youtu.be/86SZl8YHWbw) · [Download APK (v1.0.0)](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/download/v1.0.0/stay.on.battery-twin.apk) · [GitHub Releases](https://github.com/sharancode3/StayOn-BatteryTwin-App/releases/tag/v1.0.0) · [Presentation Deck (PDF)](docs/presentation/Stay_On_SNH26_Presentation.pdf) · [Architecture Specs](docs/specs/02-system-architecture.md) · [Referred Research Papers](referred-research-papers/README.md) · [App Developer Guide](app/README.md)
 
 </div>
 
@@ -36,6 +36,7 @@ Standard Android battery estimates extrapolate past idle consumption linearly (`
 | **SHA-256 Checksum** | `A76C819B639F6DB4BA2C48E2BB4008E6FD79E4F028B3BE80BA39D249C87C14CE` |
 | **Author & Track** | **SHARAN S** · SNH'26 App Development (`SNH-AD-03`) |
 | **Presentation Deck** | [PowerPoint (.pptx)](docs/presentation/Stay_On_SNH26_Presentation.pptx) · [PDF (.pdf)](docs/presentation/Stay_On_SNH26_Presentation.pdf) |
+| **Demo Video** | [YouTube Walkthrough (`4m 18s`)](https://youtu.be/86SZl8YHWbw) |
 
 ---
 
